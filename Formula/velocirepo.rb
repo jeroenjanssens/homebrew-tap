@@ -1,28 +1,28 @@
 class Velocirepo < Formula
   desc "Track your open-source project's pulse across package registries, GitHub, and the web"
   homepage "https://github.com/jeroenjanssens/velocirepo"
-  version "0.6.0"
+  version "1.4.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
       url "https://github.com/jeroenjanssens/velocirepo/releases/download/v#{version}/velocirepo_#{version}_darwin_amd64.tar.gz"
-      sha256 "c19d6bbd1c730248f5338c4d50e066fa9b102e20dca1e890b3d849b7a3c5ec37"
+      sha256 "66b1b56eaf1c8f359e08e76628b45a2cd8ac8306eec2fb3b0fa28aa3aed16d87"
     end
     if Hardware::CPU.arm?
       url "https://github.com/jeroenjanssens/velocirepo/releases/download/v#{version}/velocirepo_#{version}_darwin_arm64.tar.gz"
-      sha256 "4611c464a7781e38c856b909931f15fbc94528161f6ad328e3be5850a486c534"
+      sha256 "4e343141204a3a0096a7f850073a941e3dd5dad2b4b4e1e7a20faae936aefb7c"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
       url "https://github.com/jeroenjanssens/velocirepo/releases/download/v#{version}/velocirepo_#{version}_linux_amd64.tar.gz"
-      sha256 "0acc3fe0f582c440cd5c5a43bba2e8a606c220387fd1407afa92936e04ecb6a5"
+      sha256 "96135367e71cf2a9d9bc14b4980c732a57175db47194b69b8d3e55639c9fdc5c"
     end
     if Hardware::CPU.arm?
       url "https://github.com/jeroenjanssens/velocirepo/releases/download/v#{version}/velocirepo_#{version}_linux_arm64.tar.gz"
-      sha256 "e3e49af2414302e908e1e0a05e4c1ce1959912e19a90c4f9235a0985af34844d"
+      sha256 "a72e19bef22003befa7b78a4b67323fbcac60ffa9afb4a3042eeb83ab117d340"
     end
   end
 
